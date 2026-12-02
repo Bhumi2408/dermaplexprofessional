@@ -1,14 +1,11 @@
 import { brands, contact, socialLinks } from "@/lib/data";
 
 // Live domain. Canonicals, the sitemap, robots.txt, llms.txt and JSON-LD are all built from it.
-export const SITE_URL = "https://dermaplexprofessional.in";
+export const SITE_URL = "https://www.dermaplexprofessional.in";
 export const SITE_NAME = "Dermaplex Professional";
 
-// Absolute URL for a site path. Paths end in "/" to match the static export (trailingSlash).
+// Absolute URL for a site path. Paths end in "/" to match trailingSlash in next.config.
 export const absUrl = (path = "/") => SITE_URL + path;
-
-// Canonical link for a page, e.g. canonical("/about/").
-export const canonical = (path) => ({ alternates: { canonical: path } });
 
 // Renders a JSON-LD <script>. "<" is escaped so text can never close the script tag early.
 export function JsonLd({ data }) {

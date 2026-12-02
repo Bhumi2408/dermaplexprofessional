@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     q: "How do I contact Dermaplex Professional for third party manufacturing?",
-    a: "Call +91-9999840060, email dermaarganprofessional@gmail.com, or fill the enquiry form at dermaplexprofessional.in/contact. You can also visit L-11, Rohtak Road, Udyog Nagar, New Delhi - 110041.",
+    a: "Call +91-9999840060, email dermaarganprofessional@gmail.com, or fill the enquiry form at www.dermaplexprofessional.in/contact. You can also visit L-11, Rohtak Road, Udyog Nagar, New Delhi - 110041.",
   },
 ];
 
@@ -147,8 +147,6 @@ function Table({ head, rows }) {
   );
 }
 
-const wide = "mx-auto w-full max-w-[1760px] px-4 sm:px-8 lg:px-12";
-
 // Typography for the article body, scoped with child selectors so the content stays plain JSX.
 const prose =
   "text-[1.05rem] leading-[1.8] text-ink/85 [&_h2]:mt-14 [&_h2]:font-serif [&_h2]:text-3xl [&_h2]:leading-tight [&_h2]:text-forest sm:[&_h2]:text-4xl [&_h3]:mt-9 [&_h3]:font-serif [&_h3]:text-2xl [&_h3]:text-forest [&_p]:mt-5 [&_ul]:mt-5 [&_ul]:list-disc [&_ul]:space-y-2 [&_ul]:pl-6 [&_ol]:mt-5 [&_ol]:list-decimal [&_ol]:space-y-3 [&_ol]:pl-6 [&_li]:marker:text-rose [&_strong]:font-semibold [&_strong]:text-forest";
@@ -162,7 +160,7 @@ export default function BlogPost() {
       <Header />
       <main>
         <section className="bg-[radial-gradient(ellipse_at_80%_20%,#ffffff,#e8efe3_70%)]">
-          <div className={`${wide} py-14 lg:py-20`}>
+          <div className="mx-auto w-full max-w-5xl px-4 py-14 sm:px-6 lg:py-20">
             <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-xs uppercase tracking-[0.2em] text-muted">
               <Link href="/" className="hover:text-brand">
                 Home
@@ -174,7 +172,7 @@ export default function BlogPost() {
               <span className="text-rose">/</span>
               <span className="font-medium text-forest">{post.category}</span>
             </nav>
-            <h1 className="mt-6 max-w-4xl font-serif text-[2.2rem] leading-[1.1] text-forest sm:text-5xl lg:text-[3.4rem]">
+            <h1 className="mt-6 font-serif text-[2.2rem] leading-[1.1] text-forest sm:text-5xl lg:text-[3.4rem]">
               {post.heading}
             </h1>
             <p className="mt-5 text-sm text-muted">
@@ -183,9 +181,9 @@ export default function BlogPost() {
           </div>
         </section>
 
-        <article className="mx-auto w-full max-w-3xl px-4 pb-20 sm:px-6">
+        <article className="mx-auto w-full max-w-5xl px-4 pb-20 sm:px-6">
           <div className="relative -mt-2 aspect-video overflow-hidden rounded-[2rem] shadow-[0_24px_60px_-30px_rgba(31,61,44,0.45)] sm:mt-10">
-            <Image src={post.image} alt={post.heading} fill priority sizes="(min-width:768px) 768px, 100vw" className="object-cover" />
+            <Image src={post.image} alt={post.heading} fill priority sizes="(min-width:1024px) 1024px, 100vw" className="object-cover" />
           </div>
 
           <div className={`mt-10 ${prose}`}>
