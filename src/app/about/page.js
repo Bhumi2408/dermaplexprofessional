@@ -9,6 +9,7 @@ export const metadata = {
   title: "About Us | Dermaplex Professional",
   description:
     "Dermaplex Professional brings salon-grade hair, skin and personal care together — crafted with the goodness of nature and backed by science.",
+  alternates: { canonical: "/about/" },
 };
 
 const wide = "mx-auto w-full max-w-[1760px] px-4 sm:px-8 lg:px-12";

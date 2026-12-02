@@ -7,6 +7,7 @@ export const navLinks = [
   { label: "Our Products", href: "/products", mega: true },
   { label: "Private Label", href: "/private-label" },
   { label: "Skincare Guide", href: "/skincare-guide" },
+  { label: "Blog", href: "/blog" },
   { label: "Contact", href: "/contact" },
 ];
 
@@ -228,24 +229,32 @@ export const testimonials = [
 
 export const faqs = [
   {
-    q: "Are your products suitable for all skin types?",
-    a: "Most of our range is formulated for all skin types. Each product label mentions any specific skin type it is best suited for.",
+    q: "What is Dermaplex Professional?",
+    a: "Dermaplex Professional is a New Delhi-based brand that makes salon-grade skin care, hair care and personal care products. It offers 60+ products under three ranges: Dermaplex Professional, Derma Argan Professional and Just Derma Professional.",
   },
   {
-    q: "Do you offer professional salon packs?",
-    a: "Yes. Many of our hair and skin products come in salon-size packs, made for professionals as well as home use.",
+    q: "Where is Dermaplex Professional located?",
+    a: "Dermaplex Professional is located at L-11, Rohtak Road, Udyog Nagar Industrial Area, near Udyog Nagar Metro Station, New Delhi - 110041.",
   },
   {
-    q: "How do I choose the right product for my skin?",
-    a: "Start with your main concern — dullness, tan, dryness or hair damage — and pick from that range. Our team is also happy to guide you.",
+    q: "What products does Dermaplex Professional offer?",
+    a: "Dermaplex Professional offers hair care (shampoos, hair masks, hair spa, serums, keratin and botox treatments), skin care (face washes, sunscreen, face packs, D-Tan packs, facial kits, sheet masks, moisturiser) and personal care (gel wax, liposoluble wax, Brazilian wax and Korean gel wax).",
   },
   {
-    q: "Can I use these products daily?",
-    a: "Face washes, moisturizers and sun protection are made for daily use. Facial kits and face packs are best used weekly.",
+    q: "Are Dermaplex products for salons or for home use?",
+    a: "They are for both. Many Dermaplex Professional hair and skin products come in salon-size packs for professionals, and the same salon-grade care can be used at home.",
   },
   {
-    q: "How can I place a bulk or distributor order?",
-    a: "Reach out through the Contact section and our team will get back to you with pricing and availability.",
+    q: "Are Dermaplex products suitable for all skin types?",
+    a: "Most Dermaplex Professional products are made for all skin types. If a product suits a specific skin type best, the label says so.",
+  },
+  {
+    q: "Which Dermaplex facial kit should I choose?",
+    a: "Choose by your skin concern. Pick Vitamin C or brightening kits for dull skin, the D-Tan kit for tan removal, Hydra kits for dry skin and the Anti-Aging kit for skin rejuvenation. For special occasions, choose the Bridal Glow kit. Dermaplex Professional offers 21+ facial kit variants.",
+  },
+  {
+    q: "Can I use Dermaplex products every day?",
+    a: "Yes, for some products. Face washes, moisturisers and sunscreen are made for daily use. Facial kits and face packs work best once a week.",
   },
 ];
 

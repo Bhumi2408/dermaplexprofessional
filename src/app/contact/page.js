@@ -8,6 +8,7 @@ import { contactInfo as info, guideBanner } from "@/lib/guide";
 export const metadata = {
   title: "Contact Us | Dermaplex Professional",
   description: "Get in touch with Dermaplex Professional for product information, bulk orders and skincare advice.",
+  alternates: { canonical: "/contact/" },
 };
 
 const wide = "mx-auto w-full max-w-[1760px] px-4 sm:px-8 lg:px-12";

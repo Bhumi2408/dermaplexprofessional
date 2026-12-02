@@ -18,7 +18,13 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }) {
   const { category } = await params;
   const c = collections.find((x) => x.key === category);
-  return c ? { title: `${c.title} | Dermaplex Professional`, description: c.tagline } : {};
+  return c
+    ? {
+        title: `${c.title} | Dermaplex Professional`,
+        description: c.tagline,
+        alternates: { canonical: `/products/${c.key}/` },
+      }
+    : {};
 }
 
 export default async function CategoryPage({ params }) {

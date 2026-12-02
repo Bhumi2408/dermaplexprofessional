@@ -10,6 +10,7 @@ export const metadata = {
   title: "Private Label Manufacturing | Dermaplex Professional",
   description:
     "Launch your own skin, hair and personal care brand with Dermaplex. We manufacture salon-grade products, supplied unlabelled for your branding.",
+  alternates: { canonical: "/private-label/" },
 };
 
 const wide = "mx-auto w-full max-w-[1760px] px-4 sm:px-8 lg:px-12";

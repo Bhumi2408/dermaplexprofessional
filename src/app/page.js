@@ -5,6 +5,7 @@ import Carousel from "@/components/Carousel";
 import ProductShowcase from "@/components/ProductShowcase";
 import Footer from "@/components/Footer";
 import VideoBanner from "@/components/VideoBanner";
+import { JsonLd, faqSchema } from "@/lib/seo";
 import {
   ArrowRight,
   Leaf,
@@ -34,6 +35,10 @@ import {
   subHref,
   brands,
 } from "@/lib/data";
+
+export const metadata = {
+  alternates: { canonical: "/" },
+};
 
 const container = "mx-auto max-w-7xl px-4 sm:px-6 lg:px-8";
 // Near edge-to-edge width, used by the larger image-led sections.
@@ -809,6 +814,7 @@ function Faq() {
 export default function Home() {
   return (
     <>
+      <JsonLd data={faqSchema(faqs)} />
       <Header />
       <main>
         {/* <Hero /> */}

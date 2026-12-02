@@ -1,6 +1,7 @@
 import { DM_Serif_Display, Allura, Jost } from "next/font/google";
 import "./globals.css";
 import WhatsAppWidget from "@/components/WhatsAppWidget";
+import { SITE_URL, JsonLd, organizationSchema } from "@/lib/seo";
 
 const serif = DM_Serif_Display({
   variable: "--font-dm-serif",
@@ -20,9 +21,11 @@ const sans = Jost({
 });
 
 export const metadata = {
-  title: "Dermaplex Professional | Healthy Skin, Happier You",
+  // Lets every page give a relative canonical ("/about/") that resolves to the live domain.
+  metadataBase: new URL(SITE_URL),
+  title: "Dermaplex Professional | Salon-Grade Skin & Hair Care, Delhi",
   description:
-    "Professional skincare & haircare by Dermaplex — thoughtfully crafted with the goodness of nature and backed by science.",
+    "Explore salon-grade face washes, facial kits, keratin shampoos, hair spa & waxes by Dermaplex Professional, Delhi. Salon packs, bulk orders & private label.",
     icons:{
       icon:"/logo.jpg"
     },
@@ -39,6 +42,7 @@ export default function RootLayout({ children }) {
       className={`${serif.variable} ${script.variable} ${sans.variable} antialiased`}
     >
       <body className="min-h-full">
+        <JsonLd data={organizationSchema} />
         {children}
         <WhatsAppWidget />
       </body>

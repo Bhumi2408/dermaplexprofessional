@@ -9,6 +9,7 @@ import { collections, products, subSections, collectionCards } from "@/lib/data"
 export const metadata = {
   title: "Our Products | Dermaplex Professional",
   description: "Explore Dermaplex Professional hair care, skin care and personal care collections.",
+  alternates: { canonical: "/products/" },
 };
 
 const wide = "mx-auto w-full max-w-[1760px] px-4 sm:px-8 lg:px-12";

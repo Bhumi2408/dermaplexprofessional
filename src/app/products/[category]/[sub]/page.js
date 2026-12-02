@@ -25,8 +25,10 @@ const find = (category, sub) => {
 
 export async function generateMetadata({ params }) {
   const { category, sub } = await params;
-  const { s } = find(category, sub);
-  return s ? { title: `${s.name} | Dermaplex Professional` } : {};
+  const { c, s } = find(category, sub);
+  return s
+    ? { title: `${s.name} | Dermaplex Professional`, alternates: { canonical: `/products/${c.key}/${s.slug}/` } }
+    : {};
 }
 
 export default async function SubCategoryPage({ params }) {

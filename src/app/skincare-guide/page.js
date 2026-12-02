@@ -9,6 +9,7 @@ import { guideTabs, skinTypes, routine, ingredients, concerns, tips, guideFaqs, 
 export const metadata = {
   title: "Skincare Guide | Dermaplex Professional",
   description: "Skin types, a simple daily routine, key ingredients and common skin concerns — expert skincare guidance from Dermaplex.",
+  alternates: { canonical: "/skincare-guide/" },
 };
 
 const wide = "mx-auto w-full max-w-[1760px] px-4 sm:px-8 lg:px-12";
