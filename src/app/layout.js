@@ -1,6 +1,7 @@
 import { DM_Serif_Display, Allura, Jost } from "next/font/google";
 import "./globals.css";
 import WhatsAppWidget from "@/components/WhatsAppWidget";
+import EnquiryPopup from "@/components/EnquiryPopup";
 import { SITE_URL, JsonLd, organizationSchema } from "@/lib/seo";
 
 const serif = DM_Serif_Display({
@@ -45,6 +46,7 @@ export default function RootLayout({ children }) {
         <JsonLd data={organizationSchema} />
         {children}
         <WhatsAppWidget />
+        <EnquiryPopup />
       </body>
     </html>
   );
