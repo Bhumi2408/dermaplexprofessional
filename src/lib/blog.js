@@ -12,6 +12,17 @@ export const posts = [
     image: "/blog/3rd-party-skin-care-products-manufacturer.webp",
     category: "Manufacturing",
   },
+  {
+    slug: "shampoo-manufacturer-in-delhi",
+    title: "Best Shampoo Manufacturer in Delhi NCR | Dermaplex",
+    heading: "Shampoo Manufacturer in Delhi – Dermaplex Professional",
+    description:
+      "Looking for a shampoo manufacturer in Delhi? Get professional hair care products and private label solutions from Dermaplex Professional. Enquire now!",
+    keywords: ["Shampoo Manufacturer in Delhi", "Best Shampoo Manufacturer in Delhi NCR"],
+    date: "2026-12-04",
+    image: "/blog/shampoo-manufacturer-in-delhi.webp",
+    category: "Manufacturing",
+  },
 ];
 
 export const postPath = (slug) => `/blog/${slug}/`;
